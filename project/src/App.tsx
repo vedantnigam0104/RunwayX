@@ -1,5 +1,5 @@
 import Nav from '@/components/Nav';
-import Hero from '@/components/Hero';
+import Hero from '@/components/hero/Hero';
 import Marquee from '@/components/Marquee';
 import Platform from '@/components/Platform';
 import Network from '@/components/Network';

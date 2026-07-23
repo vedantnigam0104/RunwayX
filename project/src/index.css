@@ -40,3 +40,30 @@
     mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
   }
 }
+@keyframes float {
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+.animate-float{
+
+animation:float 7s ease-in-out infinite;
+
+}
+
+.animate-float-slow{
+
+animation:float 10s ease-in-out infinite;
+
+}
